@@ -13,7 +13,7 @@ site was built for _CSE 29 — Lab 10_ using **Markdown** and **GitHub Pages**.
 
 ## 🧠 A few things about me
 
-- 💻 I like building things — allocators, waitlists, and now this page
+- 💻 I like building things
 - 🎮 Always up for a good strategy game
 - ☕ Powered mostly by chai and curiosity
 
